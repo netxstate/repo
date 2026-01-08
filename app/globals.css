@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-black text-white;
+}
+
+.maplibregl-ctrl {
+  @apply shadow-none;
+}
+
+.map-pin {
+  @apply rounded-full border border-white/60 shadow-lg;
+}
+
+.map-card-shadow {
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+}
